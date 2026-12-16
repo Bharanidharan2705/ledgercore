@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/client.ts","./src/components/uiprimitives.tsx","./src/pages/accountspage.tsx","./src/pages/audithistorypage.tsx","./src/pages/ledgerexplorerpage.tsx","./src/pages/overviewpage.tsx","./src/pages/reconciliationpage.tsx","./src/pages/transactionspage.tsx","./src/types/ledger.ts"],"version":"5.9.3"}

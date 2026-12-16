@@ -1,0 +1,27 @@
+# Java / Maven
+target/
+*.jar
+*.war
+*.ear
+.mvn/wrapper/maven-wrapper.jar
+hs_err_pid*
+
+# Node / Frontend / Playwright
+node_modules/
+frontend/dist/
+tests/e2e/test-results/
+tests/e2e/playwright-report/
+playwright/.cache/
+
+# Environment & Secrets
+.env
+.env.local
+*.local
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

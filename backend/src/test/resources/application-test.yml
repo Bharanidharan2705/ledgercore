@@ -1,0 +1,15 @@
+spring:
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+ledgercore:
+  seed:
+    enabled: false
+  embedded-pg:
+    enabled: true
+    port: 0
